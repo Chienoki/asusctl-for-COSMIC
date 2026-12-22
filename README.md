@@ -1,3 +1,12 @@
+# asusctl COSMIC
+
+It is adopted to work alongside the `system76-power-graphics` config (as a replacement for the ROG firmware config of the GPU, which never works fully in Pop!_OS. The system control is also tied up with the `system76-power` as default; if you change one side of the config, the other side will match too, to prevent two power plants fighting each other for their own plan. Plus a Display dGPU mode, which is for full dGPU (or should called it ultimate by ROG term) and stopping iGPU from rendering anything to drag the system down specifically for ROG laptops which are designed with DisplayPort directly connected to dGPU, anything none supported shouldn't be seen the button to appear, if you having issues with it ,switch it again it will turn itself off (if you still see it from non-supported DisplayPort to dGPU models, don't touch it), everything else retained as original.
+<img width="1100" height="630" alt="image" src="https://github.com/user-attachments/assets/dc30b327-3a9d-4a82-9b27-4a1fe0c0b506" />
+
+Check the release page for releases.
+
+Read the rest of the descriptions below:
+
 # asusctl for ASUS ROG
 
 <p align="center">
