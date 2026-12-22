@@ -8,7 +8,7 @@ Plus a Display dGPU mode, which is for full dGPU (or should called it ultimate b
 
 <img width="1100" height="630" alt="image" src="https://github.com/user-attachments/assets/dc30b327-3a9d-4a82-9b27-4a1fe0c0b506" />
 
-Check the release page for releases.
+Check the `release page` for releases.
 
 Read the rest of the descriptions below:
 
